@@ -469,9 +469,9 @@ DATE_CHECK = [
     "Spain votes Sun 29 Nov · Estonia closes Russia crossings 1 Dec · Thailand mining-chemical ban Mon 30 Nov · Thanksgiving Thu 26 Nov",
 ]
 
-FOOTER = ("HOW SURE — OFFICIAL: an authority's own word · CONFIRMED: wire or two sources · "
+FOOTER = ("SOURCE CHECK — OFFICIAL: an authority's own word · CONFIRMED: wire or two sources · "
           "REPORTED: one named outlet · CLAIM: one side's word, unverified. "
-          "Scenes are drawings, not photographs.")
+          "Every scene here is a drawing.")
 
 
 # ---------------------------------------------------------------- panels
