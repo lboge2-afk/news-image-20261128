@@ -13,8 +13,7 @@ world news in one image.
   record, Riyadh intercept, MSF Gaza, Crete migrants, Macy's 100th parade,
   LA quake, Falklands tribunal, Tirana protest), a Saturday-in-Numbers box,
   a UTC timeline, 28 more stories by region, a world map with 13 numbered
-  pins, a date-check box, and a HOW SURE legend. Scenes are drawings, not
-  photographs. Every story happened or was first reported on Saturday
+  pins, a date-check box, and a SOURCE CHECK legend. Every scene here is a drawing. Every story happened or was first reported on Saturday
   28 November 2026 (UTC).
 - **Program:** `main.py` (Python 3.13, standard library only) copies
   `entry.png` to `/output/entry.png` (or `$MAKEFUN_OUTPUT_DIR` outside the
