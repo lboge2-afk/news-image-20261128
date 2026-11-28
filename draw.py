@@ -4,7 +4,7 @@
 Draws a 1024x1024 news broadsheet entirely in code (Pillow, stdlib only):
 masthead, region chips, UTC timeline, 13 pictured stories with flat
 vector-style scenes, a numbers box, 28 more stories by region, a world map
-with numbered pins, a date-check box and a HOW SURE legend.
+with numbered pins, a date-check box and a SOURCE CHECK legend.
 
 Deterministic: no network, no clock, no randomness. Running it twice
 produces byte-identical output.
@@ -499,7 +499,7 @@ def draw_panel(d, x, y, w, h, p):
     bf = F_SANS(10)
     draw_wrapped(d, (x + 6, y + 130), p["body"], bf, w - 12, (60, 58, 52),
                  leading=12, max_lines=3)
-    # source + HOW SURE chip
+    # source + SOURCE CHECK chip
     sf = F_SANS(8)
     d.text((x + 6, y + h - 13), p["src"], font=sf, fill=GREY)
     cf = F_BOLD(8)
