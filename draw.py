@@ -433,8 +433,8 @@ ALSO = [
     (22, "CHINA", "Flies 33 sorties before Taiwan vote", "Reuters"),
     (23, "GEORGIA", "Two years of nightly protests marked", "Reuters"),
     (24, "N. ZEALAND", "All Blacks beat England 26–8 in London", "AP"),
-    (25, "WALES", "Beat Japan 40–10 in London", "Reuters"),
-    (26, "ENGLAND", "Brentford beat Man Utd 4–0", "Reuters"),
+    (25, "GULF OF ADEN", "Pirates board ship, then leave", "UKMTO · AFP"),
+    (26, "GULF OF OMAN", "US hits ship at Iran blockade", "J. Times · PBS"),
     (27, "SPAIN", "Davis Cup: Spain beats Britain, into final", "AP"),
     (28, "QATAR", "GP: Russell takes pole", "Formula 1"),
     (29, "JAPAN", "Skating: Malinin wins in Tokyo", "ISU"),
@@ -453,9 +453,9 @@ ALSO = [
 ]
 
 CHIPS = [
-    ("EUROPE 12", (43, 76, 126)), ("MIDDLE EAST 7", (138, 90, 43)),
+    ("EUROPE 10", (43, 76, 126)), ("MIDDLE EAST 8", (138, 90, 43)),
     ("E. ASIA 6", (179, 84, 30)), ("N. AMERICA 5", (46, 125, 107)),
-    ("S. AMERICA 3", (106, 138, 47)), ("AFRICA 3", (201, 138, 27)),
+    ("S. AMERICA 3", (106, 138, 47)), ("AFRICA 4", (201, 138, 27)),
     ("OCEANIA 2", (63, 127, 184)), ("S. ASIA 1", (122, 74, 138)),
     ("SE ASIA 1", (163, 58, 107)), ("WORLD 1", (85, 85, 85)),
 ]
@@ -526,7 +526,7 @@ def draw_masthead(d):
     # top strip
     d.rectangle([0, 0, W, 24], fill=NAVY_DARK)
     tf = F_BOLD(12)
-    s = ("41 STORIES · 10 REGIONS · 13 DRAWN SCENES · 19 SOURCES — "
+    s = ("41 STORIES · 10 REGIONS · 13 DRAWN SCENES · 21 SOURCES — "
          "EVERY ONE FROM SATURDAY 28 NOVEMBER 2026")
     d.text(((W - text_w(s, tf)) / 2, 5), s, font=tf, fill=WHITE)
     # kicker
